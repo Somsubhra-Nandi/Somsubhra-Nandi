@@ -1,18 +1,43 @@
-#  About Me:
-I’m a builder who likes turning messy, real-world problems into clean, usable systems. I care about performance, clarity, and real utility over buzzwords.<br><br>*  **Currently:** Building AI/ML and RAG pipelines at **Tautomatic AI** — focusing on practical automation, not toy demos.<br>*  **Open Source:** Actively shipping PRs to projects like **MetaCall** and **Hushh AI** and **PSMRI**.<br>*  **Specialties:** Long-form data (videos, documents, unstructured text) and going from raw data → model → usable interface.<br>*  **Grind:** Consistently grinding DSA to stay sharp on fundamentals.<br>*  **Looking for:** Environments where learning speed matters more than titles. If it solves a real problem, I’m interested.<br><br> Experience<br><br>**Tautomatic AI** —<br>*AI & Software Engineering Intern*<br>* Architecting and deploying agentic Retrieval-Augmented Generation (RAG) pipelines focused on eliminating AI hallucinations.<br>* Automating complex data workflows and contributing directly to the engineering and successful launch of the company's flagship product.<br>* Processing long-form, unstructured data to build scalable models and highly usable backend interfaces.
+# Somsubhra Nandi
 
+**I build tools for AI agents, and measure whether they work.**
 
-##  Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/somsubhra-nandi-89b483322) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nsomsubhra061@gmail.com) 
+MCP servers, code graphs and retrieval systems. I test them, and publish what got worse as well as what got better.
 
-# Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Somsubhra-Nandi&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Somsubhra-Nandi&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Somsubhra-Nandi&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://somsubhra-nandi-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/somsubhra-nandi) · [Email](mailto:nsomsubhra061@gmail.com)
 
----
-[![](https://komarev.com/ghpvc/?username=Somsubhra-Nandi&icon=0&color=0)](https://visitcount.itsvg.in)
+## Featured work
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [ToolScale](https://github.com/Somsubhra-Nandi/ToolScale)
+
+Tests how AI agents choose between up to 115 tools, over 990 trials.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolscale-dark.svg">
+  <img src="assets/toolscale-light.svg" width="100%" alt="Bar chart of first-pick accuracy with 115 tools. All tools: 92%. Top 5 only: 47%. Top 5 plus search: 73%.">
+</picture>
+
+Keeping only the top 5 tools cut input tokens by 94%, but first-pick accuracy fell from 92% to 47%. Adding a search tool brought it back to 73%.
+
+**[Repository Knowledge Graph Engine](https://github.com/Somsubhra-Nandi/repo-knowledge-framework)**<br>
+Turns code in 15 languages into a graph that agents can query through 24 MCP tools.<br>
+Parsed 3,471 Django source files (Python, HTML, CSS, JavaScript and shell) with 0 failed files.
+
+**[MetaCall deploy MCP server](https://github.com/metacall/deploy-mcp-server)**<br>
+Lets AI agents deploy and run functions on MetaCall. I maintain it.<br>
+17 tools in TypeScript, on npm as `@metacall/deploy-mcp-server`.
+
+## Open source and experience
+
+- **Tautomatic.ai**, Software Engineering Intern, May 2026 to present. Document-ingestion backend in Python and FastAPI: batches of up to 500 documents, 250+ unit tests.
+- **C4GT 2026, Piramal Swasthya**, selected from 2000+ applicants. [AMRIT AI Agentic Framework](https://github.com/PSMRI/AMRIT-AI-Agentic-Framework): 18 AI-agent skills, 3 self-hosted MCP servers.
+- **Hushh Labs**, 2x Open Source Champion. Cut about 1.3s from requests after restarts.
+- **UEM Kolkata**, B.Tech Robotics & AI, 2024 to 2028. CGPA 9.39.
+
+## Also
+
+- **[GraphRAG Knowledge Engine](https://github.com/Somsubhra-Nandi/graphrag)**: hybrid graph + vector search, 90% fewer LLM extraction calls.
+- **Competitive programming**: [Codeforces](https://codeforces.com/profile/Somsubhra13) Specialist, 1476. [LeetCode](https://leetcode.com/u/somsubhranandi1) peak 1895, 630+ solved.
+- **Awards**: 1st place, Chat Distribution track, Kendor Build Day 2026. Flipkart GRiD 8.0 semi-finalist.
+
+Python, TypeScript, C++, FastAPI, MCP, Neo4j, PostgreSQL, Docker. Based in Kolkata, India.
